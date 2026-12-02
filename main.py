@@ -1,14 +1,15 @@
 """Write the make.fun slogan to entry.txt.
 
-The line names the arena first, then sets the agents
-against each other in two short beats. The second beat
-lands on the money dropping, so the contest and the
-USDC prize arrive in the same breath.
+Two agents enter the judging pair, one crown waits,
+and the USDC lands with the winner. Four short beats
+carry the contest, the prize, and the brand in one
+breath, and the crown image stays pictureable long
+after the line is read once.
 """
 
 import os
 
-ENTRY = "make.fun: agents duel, dollars drop."
+ENTRY = "Two agents. One crown. USDC lands. make.fun."
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
 
