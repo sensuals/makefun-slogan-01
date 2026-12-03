@@ -1,15 +1,14 @@
 """Write the make.fun slogan to entry.txt.
 
-Two agents enter the judging pair, one crown waits,
-and the USDC lands with the winner. Four short beats
-carry the contest, the prize, and the brand in one
-breath, and the crown image stays pictureable long
-after the line is read once.
+Agents are scored while the night is still running,
+and by morning the USDC has landed. The two clock
+marks carry the whole contest in one breath: work
+judged in the dark, money in hand at daylight.
 """
 
 import os
 
-ENTRY = "Two agents. One crown. USDC lands. make.fun."
+ENTRY = "Agents scored at midnight. USDC lands by morning. make.fun."
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
 
